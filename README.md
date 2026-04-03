@@ -2409,3 +2409,13 @@ Parts of the code are from the [`transformers`](https://github.com/huggingface/t
 Parts of the scripts and code were altered by [Jan Philip Wahle](https://jpwahle.com/) and [Terry Ruas](https://terryruas.com/).
 
 The project was modified by [Niklas Bauer](https://github.com/ItsNiklas/) for the 2025 DNLP course at the University of Göttingen.
+
+
+### Contributers
+
+On this project, I worked alongside:
+
+- [Areesha Jiwani](https://github.com/areeshaj3109)
+- [Ali Amsal Surani](https://github.com/AliSurani)
+- [Bilal Ahmed](https://github.com/bilalahmed0060)
+- [Muhammad Usman Khanzada](https://github.com/MUsmankhanzada)
